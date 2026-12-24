@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "a5088fac5c2b53b1",
+        "id": "52d7814a36fb8411",
         "type": "tabs",
         "children": [
           {
-            "id": "31bf1fcf1a412f6d",
+            "id": "fe74cae5bdcf3d51",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "JAVASCRIPT/38. async and await.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "38. async and await"
             }
           }
         ]
@@ -79,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 288.16668701171875
+    "width": 362.2665710449219
   },
   "right": {
     "id": "698cc3a6402397bd",
@@ -200,36 +207,37 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "31bf1fcf1a412f6d",
+  "active": "fe74cae5bdcf3d51",
   "lastOpenFiles": [
-    "JAVASCRIPT/31. Attribute Methods.md",
-    "JAVASCRIPT/32. Events.md",
-    "JAVA/Wrapper Class.md",
-    "JAVA/Generics.md",
-    "JAVASCRIPT/30. HTML Collection and NodList.md",
-    "JAVASCRIPT/16. JS Engine.md",
-    "JAVA/OOPS.md",
-    "SQL SYLLABUS/DATABASES/DATABASE RELATED QRUERIES.md",
-    "PL SQL/PL SQL.md",
-    "JAVA/Exception.md",
-    "JAVASCRIPT/28. asynchronous code.md",
-    "JAVASCRIPT/29. DOM.md",
-    "JAVASCRIPT/22. Math Object.md",
-    "JAVASCRIPT_INDEX.md",
-    "JAVASCRIPT/1. Introduction.md",
+    "JAVASCRIPT/15. CALL STACK.md",
+    "JAVASCRIPT/14. CLOSURE.md",
+    "JAVASCRIPT/13. SCOPE CHAINING.md",
+    "JAVASCRIPT/16. Window Function.md",
+    "JAVASCRIPT/17. JS Engine.md",
+    "JAVASCRIPT/18. ARRAY.md",
+    "JAVASCRIPT/19. ARRAY HIGHER ORDER FUNCTIONS.md",
+    "JAVASCRIPT/20. STRING.md",
+    "JAVASCRIPT/21. Object.md",
+    "JAVASCRIPT/22. Local Storage And Session Storage..md",
+    "JAVASCRIPT/23. Math Object.md",
+    "JAVASCRIPT/24. Destructuring.md",
+    "JAVASCRIPT/25. Date Object.md",
+    "JAVASCRIPT/26. Modules.md",
+    "JAVASCRIPT/27. Shallow Copy and Deep Copy..md",
+    "JAVASCRIPT/28. SetTimeOut() and SetInterval().md",
+    "JAVASCRIPT/29. asynchronous code.md",
+    "JAVASCRIPT/31. HTML Collection and NodList.md",
+    "JAVASCRIPT/32. Attribute Methods.md",
+    "JAVASCRIPT/33. Events.md",
+    "JAVASCRIPT/34. Event Propogation and Event Delegation.md",
+    "JAVASCRIPT/35. Generator function.md",
+    "JAVASCRIPT/36. Promises.md",
+    "JAVASCRIPT/37. fetch() API & response.json().md",
+    "JAVASCRIPT/30. DOM.md",
+    "JAVASCRIPT/38. async and await.md",
+    "banner.svg",
     "JAVASCRIPT.zip",
-    "JAVASCRIPT/26. Shallow Copy and Deep Copy..md",
-    "JAVASCRIPT/5. PRIMITIVE DATATYPE.md",
-    "JAVASCRIPT/13. CLOSURE.md",
-    "JAVASCRIPT/10. STRICT MODE.md",
-    "JAVASCRIPT/7. EXPLICIT TYPE CASTING.md",
-    "JAVASCRIPT/6. IMPLICIT TYPE CASTING.md",
-    "JAVASCRIPT/14. CALL STACK.md",
-    "JAVASCRIPT/12. SCOPE CHAINING.md",
     "PL SQL",
-    "JAVASCRIPT/18. ARRAY HIGHER ORDER FUNCTIONS.md",
-    "JAVASCRIPT/11. TYPE OF FUNCTIONS.md",
-    "JAVASCRIPT/9. HOISTING.md",
     "Attachments/asynchronous code.png",
     "Attachments",
     "JAVASCRIPT/15. OBJECTS",
