@@ -4,24 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "52d7814a36fb8411",
+        "id": "28712092d0b925d8",
         "type": "tabs",
         "children": [
           {
-            "id": "fe74cae5bdcf3d51",
+            "id": "64fc77d514a822c0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JAVASCRIPT/38. async and await.md",
-                "mode": "source",
+                "file": "JAVASCRIPT/04. Tokens.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "38. async and await"
+              "title": "04. Tokens"
             }
           }
         ]
@@ -207,8 +207,12 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "fe74cae5bdcf3d51",
+  "active": "64fc77d514a822c0",
   "lastOpenFiles": [
+    "JAVASCRIPT/03. Variables.md",
+    "JAVASCRIPT/02. Features of Js.md",
+    "JAVASCRIPT/01. Introduction.md",
+    "JAVASCRIPT/38. async and await.md",
     "JAVASCRIPT/15. CALL STACK.md",
     "JAVASCRIPT/14. CLOSURE.md",
     "JAVASCRIPT/13. SCOPE CHAINING.md",
@@ -231,10 +235,6 @@
     "JAVASCRIPT/33. Events.md",
     "JAVASCRIPT/34. Event Propogation and Event Delegation.md",
     "JAVASCRIPT/35. Generator function.md",
-    "JAVASCRIPT/36. Promises.md",
-    "JAVASCRIPT/37. fetch() API & response.json().md",
-    "JAVASCRIPT/30. DOM.md",
-    "JAVASCRIPT/38. async and await.md",
     "banner.svg",
     "JAVASCRIPT.zip",
     "PL SQL",
