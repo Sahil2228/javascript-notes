@@ -3,7 +3,6 @@
   "cssTheme": "Things",
   "enabledCssSnippets": [
     "colored-headings",
-    "graph-styler-cyber",
-    "dark-pdf"
+    "graph-styler-cyber"
   ]
 }
