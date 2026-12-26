@@ -16,5 +16,8 @@
   "obsidian-linter",
   "obsidian42-brat",
   "vault-selector",
-  "obsidian-git"
+  "obsidian-git",
+  "webpage-html-export",
+  "easy-bake",
+  "better-export-pdf"
 ]
