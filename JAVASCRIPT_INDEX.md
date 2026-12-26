@@ -1,37 +1,112 @@
 - ![[01. Introduction]]
+---
+---
 - ![[02. Features of Js]]
+---
+---
 - ![[03. Variables]]
+---
+---
 - ![[04. Tokens]]
+---
+---
 - ![[05. PRIMITIVE DATATYPE]]
+------
+---
+- ![[06. SCOPE]]
+---
+---
 - ![[07. IMPLICIT TYPE CASTING]]
+---
+---
 - ![[08. EXPLICIT TYPE CASTING]]
+---
+---
 - ![[09. OUTPUT METHOD]]
+---
+---
 - ![[10. HOISTING]]
+---
+---
 - ![[11. STRICT MODE]]
+---
+---
 - ![[12. TYPE OF FUNCTIONS]]
+---
+---
 - ![[13. SCOPE CHAINING]]
+---
+---
 - ![[14. CLOSURE]]
+---
+---
 - ![[15. CALL STACK]]
+---
+---
 - ![[16. Window Function]]
+---
+---
 - ![[17. JS Engine]]
+---
+---
 - ![[18. ARRAY]]
+---
+---
 - ![[19. ARRAY HIGHER ORDER FUNCTIONS]]
+---
+---
 - ![[20. STRING]]
+---
+---
 - ![[21. Object]]
+---
+---
 - ![[22. Local Storage And Session Storage.]]
+---
+---
 - ![[23. Math Object]]
+---
+---
 - ![[24. Destructuring]]
+---
+---
 - ![[25. Date Object]]
+---
+---
 - ![[26. Modules]]
+---
+---
 - ![[27. Shallow Copy and Deep Copy.]]
+---
+---
 - ![[28. SetTimeOut() and SetInterval()]]
+---
+---
 - ![[29. asynchronous code]]
+---
+---
 - ![[30. DOM]]
+---
+---
 - ![[31. HTML Collection and NodList]]
+---
+---
 - ![[32. Attribute Methods]]
+----
+---
 - ![[33. Events]]
+---
+---
 - ![[34. Event Propogation and Event Delegation]]
+---
+---
 - ![[35. Generator function]]
+---
+---
 - ![[36. Promises]]
+---
+---
 - ![[37. fetch() API & response.json()]]
+---
+---
 - ![[38. async and await]]

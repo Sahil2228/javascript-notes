@@ -39,3 +39,27 @@
     page-break-inside: avoid !important;
   }
 }
+
+  .callout {
+    background-color: rgba(46, 204, 113, 0.12) !important;
+    border-left: 4px solid #2ecc71 !important;
+    color: #dcddde !important;
+    padding: 12px 16px !important;
+    border-radius: 6px !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .callout-title, .callout-title-inner {
+    color: #2ecc71 !important;
+    font-weight: 600 !important;
+  }
+
+  .callout-content, .callout-content p, .callout-content li {
+    color: #dcddde !important;
+  }
+
+  .callout-icon svg {
+    color: #2ecc71 !important;
+    stroke: #2ecc71 !important;
+  }
