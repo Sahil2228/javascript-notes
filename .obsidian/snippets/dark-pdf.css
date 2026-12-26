@@ -38,16 +38,23 @@
     color: #abb2bf !important;
   }
 
-  /* Prevent Splitting Across Sheets */
+  /* Prevent Diagrams & Blockquotes From Splitting */
   blockquote, img, svg {
     break-inside: avoid !important;
     page-break-inside: avoid !important;
   }
 
-  /* Default Callouts ([!note], [!info], [!abstract]) -> Soft Light Blue */
+  /* Default Callouts ([!note], [!info], [!abstract]) -> Solid Dark Sky Blue */
   .callout {
-    background-color: rgba(56, 189, 248, 0.12) !important;
-    border: 1px solid rgba(56, 189, 248, 0.25) !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    filter: none !important;
+    transform: none !important;
+    background-color: #1c2b36 !important;
+    border: 1px solid #2b4c65 !important;
     border-left: 4px solid #38bdf8 !important;
     color: #dcddde !important;
     padding: 12px 16px !important;
@@ -70,11 +77,11 @@
     color: #dcddde !important;
   }
 
-  /* Tip & Hint Callouts ([!tip], [!hint]) -> Mint Teal */
+  /* Tip & Hint Callouts ([!tip], [!hint]) -> Solid Dark Mint Teal */
   .callout[data-callout="tip"],
   .callout[data-callout="hint"] {
-    background-color: rgba(45, 212, 191, 0.12) !important;
-    border-color: rgba(45, 212, 191, 0.25) !important;
+    background-color: #1a2e2c !important;
+    border-color: #264d49 !important;
     border-left-color: #2dd4bf !important;
   }
   .callout[data-callout="tip"] .callout-title-inner,
@@ -85,11 +92,11 @@
     stroke: #2dd4bf !important;
   }
 
-  /* Important & Example Callouts ([!important], [!example]) -> Soft Lavender */
+  /* Important & Example Callouts ([!important], [!example]) -> Solid Dark Lavender */
   .callout[data-callout="important"],
   .callout[data-callout="example"] {
-    background-color: rgba(167, 139, 250, 0.12) !important;
-    border-color: rgba(167, 139, 250, 0.25) !important;
+    background-color: #272236 !important;
+    border-color: #3f365c !important;
     border-left-color: #a78bfa !important;
   }
   .callout[data-callout="important"] .callout-title-inner,
@@ -100,11 +107,11 @@
     stroke: #a78bfa !important;
   }
 
-  /* Warning & Caution Callouts ([!warning], [!caution]) -> Warm Amber */
+  /* Warning & Caution Callouts ([!warning], [!caution]) -> Solid Dark Amber */
   .callout[data-callout="warning"],
   .callout[data-callout="caution"] {
-    background-color: rgba(251, 191, 36, 0.12) !important;
-    border-color: rgba(251, 191, 36, 0.25) !important;
+    background-color: #2e281a !important;
+    border-color: #544726 !important;
     border-left-color: #fbbf24 !important;
   }
   .callout[data-callout="warning"] .callout-title-inner,
@@ -115,12 +122,12 @@
     stroke: #fbbf24 !important;
   }
 
-  /* Danger & Bug Callouts ([!danger], [!bug], [!error]) -> Soft Coral Red */
+  /* Danger & Bug Callouts ([!danger], [!bug], [!error]) -> Solid Dark Coral Red */
   .callout[data-callout="danger"],
   .callout[data-callout="bug"],
   .callout[data-callout="error"] {
-    background-color: rgba(248, 113, 113, 0.12) !important;
-    border-color: rgba(248, 113, 113, 0.25) !important;
+    background-color: #2f1d1f !important;
+    border-color: #572d31 !important;
     border-left-color: #f87171 !important;
   }
   .callout[data-callout="danger"] .callout-title-inner,
