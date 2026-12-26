@@ -1,171 +1,41 @@
-
 /* =========================================
-   DARK PDF THEME
-   Obsidian + Better Export PDF
+   OBSIDIAN DARK THEME FOR PDF EXPORT
+   Matches Obsidian Dark Mode + Blockquotes
    ========================================= */
 
 @media print {
 
-  /* =========================================
-     1. DARK DOCUMENT BACKGROUND
-     ========================================= */
-
+  /* 1. DARK BACKGROUND & CRISP LIGHT TEXT */
+  html,
   body,
   .print,
   .markdown-preview-view,
   .markdown-rendered {
     background-color: #1e1e1e !important;
+    color: #dcddde !important;
+    --background-primary: #1e1e1e !important;
+    --background-secondary: #252526 !important;
+    --code-background: #282c34 !important;
+    --code-normal: #abb2bf !important;
+    --text-normal: #dcddde !important;
+    --text-muted: #999999 !important;
+    --blockquote-border-color: #38bdf8 !important;
+    --embed-border-left: transparent !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
-
-  body,
-  .print,
-  .markdown-preview-view {
-    --background-primary: #1e1e1e;
-    --background-secondary: #252526;
-    --code-background: #282c34;
-    --code-normal: #abb2bf;
-    --text-muted: #999999;
-  }
-
-  /* =========================================
-     2. PRESERVE ALL PRINT COLORS
-     ========================================= */
 
   * {
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
 
-  /* =========================================
-     3. CALLOUTS - ALWAYS LIGHT MODE
-     ========================================= */
-
-  .callout,
-  .markdown-rendered .callout,
-  .markdown-preview-view .callout {
-    background-color: #eaf8f6 !important;
-    border: 1px solid #ccebe6 !important;
-    border-radius: 10px !important;
-    color: #252525 !important;
-
-    --callout-color: 65, 190, 175;
-    --callout-icon: var(--callout-icon);
-
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
+  /* Normal paragraphs, lists & tables */
+  p, li, ul, ol, td, th {
+    color: #dcddde !important;
   }
 
-  /* Callout title */
-
-  .callout-title,
-  .callout-title-inner {
-    color: #269f98 !important;
-    font-weight: 700 !important;
-  }
-
-  /* Callout content */
-
-  .callout-content,
-  .callout-content p,
-  .callout-content li,
-  .callout-content ul,
-  .callout-content ol {
-    color: #252525 !important;
-  }
-
-  /* Preserve colourful bold text */
-
-  .callout strong,
-  .callout b {
-    color: #e66a9b !important;
-  }
-
-  /* Preserve inline code inside callouts */
-
-  .callout code {
-    background-color: #dcefed !important;
-    color: #397fae !important;
-  }
-
-  /* =========================================
-     4. CODE BLOCK BACKGROUND
-     ========================================= */
-
-  pre,
-  .markdown-rendered pre {
-    background-color: #282c34 !important;
-    border: 1px solid #3e4451 !important;
-    border-radius: 7px !important;
-
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
-  }
-
-  /* =========================================
-     5. PRESERVE CODE SYNTAX COLORS
-     ========================================= */
-
-  pre code,
-  .markdown-rendered pre code {
-    background-color: transparent !important;
-  }
-
-  pre code span,
-  .markdown-rendered pre code span {
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-  }
-
-  /* =========================================
-     6. INLINE CODE
-     ========================================= */
-
-  :not(pre) > code,
-  .markdown-rendered :not(pre) > code {
-    background-color: #2c313c !important;
-    color: #61afef !important;
-    -webkit-text-fill-color: #61afef !important;
-    border-radius: 4px !important;
-  }
-
-  /* =========================================
-     7. HEADINGS
-     ========================================= */
-
-  h1, h2, h3, h4, h5, h6 {
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-  }
-
-  /* =========================================
-     8. IMAGES AND SVG
-     ========================================= */
-
-  img,
-  svg {
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
-  }
-
-  /* =========================================
-     9. DOCUMENT END SPACING
-     ========================================= */
-
-  .markdown-preview-view::after,
-  .markdown-rendered::after {
-    content: "\00a0";
-    display: block;
-    height: 80px;
-  }
-
-    /* =========================================
-     10. PREVENT EMBEDDED NOTES FROM CLIPPING
-     ========================================= */
+  /* 2. UN-CLIP EMBEDDED NOTES & REMOVE LEFT EMBED LINE */
   .internal-embed,
   .markdown-embed,
   .markdown-embed-content,
@@ -175,125 +45,86 @@
     max-height: none !important;
     overflow: visible !important;
     contain: none !important;
+    border-left: none !important;
+    padding-left: 0 !important;
+    margin: 0 !important;
   }
 
-}
+  .markdown-embed-title,
+  .markdown-embed-link {
+    display: none !important;
+  }
 
-/* =========================================
-   CALLOUT - PURE WHITE DESIGN
-   Colourful text, NO dark patches
-   ========================================= */
-
-.callout,
-.callout[data-callout] {
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-
-    background: #ffffff !important;
-    background-color: #ffffff !important;
-
-    border: 1px solid #e2e8ed !important;
-    border-left: 4px solid #55b9ad !important;
-    border-radius: 10px !important;
-
-    padding: 14px 18px !important;
-    margin: 16px 0 !important;
-
-    color: #303b40 !important;
-    -webkit-text-fill-color: #303b40 !important;
-
-    box-shadow: 0 2px 6px rgba(0,0,0,0.04) !important;
-
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-
+  /* 3. CODE BLOCKS (Dark surface + crisp punctuation) */
+  pre,
+  .markdown-rendered pre {
+    background-color: #282c34 !important;
+    color: #abb2bf !important;
+    border: 1px solid #3e4451 !important;
+    border-radius: 7px !important;
+    padding: 14px 16px !important;
     break-inside: avoid !important;
     page-break-inside: avoid !important;
-}
+  }
 
-/* TITLE */
-
-.callout-title {
-    color: #209e96 !important;
-    -webkit-text-fill-color: #209e96 !important;
-    font-weight: 700 !important;
-}
-
-.callout-title-inner {
-    color: #209e96 !important;
-    -webkit-text-fill-color: #209e96 !important;
-}
-
-.callout-icon,
-.callout-icon svg {
-    color: #209e96 !important;
-}
-
-/* NORMAL TEXT */
-
-.callout-content,
-.callout-content p,
-.callout-content li,
-.callout-content span {
-    color: #303b40 !important;
-    -webkit-text-fill-color: #303b40 !important;
-    background: transparent !important;
+  pre code,
+  .markdown-rendered pre code {
     background-color: transparent !important;
-    line-height: 1.65 !important;
-}
+    color: #abb2bf !important;
+  }
 
-/* BOLD AND IMPORTANT TEXT */
-
-.callout-content strong,
-.callout-content b {
-    color: #e45f91 !important;
-    -webkit-text-fill-color: #e45f91 !important;
-    font-weight: 700 !important;
-}
-
-/* ALL INLINE CODE - REMOVE DARK PATCHES */
-
-.callout code,
-.callout-content code,
-.callout-content p code,
-.callout-content li code,
-.callout-title code {
-    background: #f1f5f9 !important;
-    background-color: #f1f5f9 !important;
-
-    color: #287fb0 !important;
-    -webkit-text-fill-color: #287fb0 !important;
-
-    border: 1px solid #e2e8f0 !important;
+  /* 4. INLINE CODE PILLS */
+  :not(pre) > code,
+  .markdown-rendered :not(pre) > code {
+    background-color: #2c313c !important;
+    color: #61afef !important;
+    -webkit-text-fill-color: #61afef !important;
     border-radius: 4px !important;
-
     padding: 2px 5px !important;
-    box-shadow: none !important;
-}
+  }
 
-/* LINKS */
+  /* 5. BLOCKQUOTES (> **📌 Note** sections) */
+  blockquote,
+  .markdown-rendered blockquote {
+    background-color: #23272e !important;
+    border-left: 4px solid #38bdf8 !important;
+    border-radius: 0 6px 6px 0 !important;
+    padding: 10px 16px !important;
+    margin: 14px 0 !important;
+    color: #dcddde !important;
+    -webkit-text-fill-color: #dcddde !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
 
-.callout a {
-    color: #3188b5 !important;
-    -webkit-text-fill-color: #3188b5 !important;
-    text-decoration: underline !important;
-}
+  blockquote p,
+  blockquote li {
+    color: #dcddde !important;
+    -webkit-text-fill-color: #dcddde !important;
+  }
 
-/* REMOVE DARK BACKGROUNDS FROM NESTED ELEMENTS */
+  blockquote strong,
+  blockquote b {
+    color: #38bdf8 !important;
+    -webkit-text-fill-color: #38bdf8 !important;
+  }
 
-.callout *,
-.callout-content *,
-.callout-title * {
-    box-shadow: none !important;
-}
+  /* 6. IMAGES, DIAGRAMS & DIVIDERS */
+  img,
+  svg {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
 
-/* PRESERVE PRINT COLOURS */
+  hr {
+    border-color: #3e4451 !important;
+  }
 
-.callout,
-.callout * {
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-    visibility: visible !important;
-    opacity: 1 !important;
+  /* 7. END OF DOCUMENT SPACER */
+  .markdown-preview-view::after,
+  .markdown-rendered::after {
+    content: "\00a0" !important;
+    display: block !important;
+    height: 100px !important;
+  }
 }
