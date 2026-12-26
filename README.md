@@ -1,4 +1,3 @@
-
 <img src="./banner.svg" alt="JavaScript Notes Banner" width="100%" />
 
 # JavaScript Notes
@@ -9,7 +8,8 @@ This repository contains structured, subject-wise **QSpiders study notes**, form
 
 These notes are organized to help anyone looking to gain in-depth knowledge of JavaScript, understand concepts clearly, and build strong fundamentals.
 
-> [!IMPORTANT]
+**📌 **
+
 > **This repository is constantly updated!**
 >
 > New notes, explanations, and improvements are added regularly.
