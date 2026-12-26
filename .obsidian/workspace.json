@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "28712092d0b925d8",
+        "id": "f1a029dd10532d0a",
         "type": "tabs",
         "children": [
           {
-            "id": "d8e8f72e142174fc",
+            "id": "0b78e6383227ad62",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JAVASCRIPT/30. DOM.md",
+                "file": "JAVASCRIPT_INDEX.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,130 +21,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "30. DOM"
+              "title": "JAVASCRIPT_INDEX"
             }
           },
           {
-            "id": "0a4ea9ae59d2a2b0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVASCRIPT/31. HTML Collection and NodList.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "31. HTML Collection and NodList"
-            }
-          },
-          {
-            "id": "c6a060c0ae3f7af0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVASCRIPT/32. Attribute Methods.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "32. Attribute Methods"
-            }
-          },
-          {
-            "id": "bfdb1f6e0dffac31",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVASCRIPT/33. Events.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "33. Events"
-            }
-          },
-          {
-            "id": "65457726ce7939b9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVASCRIPT/34. Event Propogation and Event Delegation.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "34. Event Propogation and Event Delegation"
-            }
-          },
-          {
-            "id": "104a6dd2d0bbd5d0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVASCRIPT/35. Generator function.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "35. Generator function"
-            }
-          },
-          {
-            "id": "2bc0647571992622",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVASCRIPT/36. Promises.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "36. Promises"
-            }
-          },
-          {
-            "id": "488c6d34fcf9fa08",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVASCRIPT/37. fetch() API & response.json().md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "37. fetch() API & response.json()"
-            }
-          },
-          {
-            "id": "8900cb3dea7bc4d4",
+            "id": "b55542fe3190f1ae",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -160,8 +41,7 @@
               "title": "38. async and await"
             }
           }
-        ],
-        "currentTab": 8
+        ]
       }
     ],
     "direction": "vertical"
@@ -341,26 +221,31 @@
       "tree-graph-view:Open Tree View": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "graph-styler:Graph Styler": false,
-      "omnisearch:Omnisearch": false
+      "omnisearch:Omnisearch": false,
+      "webpage-html-export:Export as HTML": false
     }
   },
-  "active": "8900cb3dea7bc4d4",
+  "active": "0b78e6383227ad62",
   "lastOpenFiles": [
-    "JAVASCRIPT/37. fetch() API & response.json().md",
-    "JAVASCRIPT/36. Promises.md",
-    "JAVASCRIPT/35. Generator function.md",
-    "JAVASCRIPT/34. Event Propogation and Event Delegation.md",
-    "JAVASCRIPT/33. Events.md",
-    "JAVASCRIPT/32. Attribute Methods.md",
-    "JAVASCRIPT/31. HTML Collection and NodList.md",
-    "JAVASCRIPT/30. DOM.md",
-    "JAVASCRIPT/29. asynchronous code.md",
-    "JAVASCRIPT/28. SetTimeOut() and SetInterval().md",
-    "JAVASCRIPT/27. Shallow Copy and Deep Copy..md",
-    "JAVASCRIPT/26. Modules.md",
-    "JAVASCRIPT/25. Date Object.md",
-    "JAVASCRIPT/24. Destructuring.md",
+    "JAVASCRIPT/38. async and await.md",
+    "JAVASCRIPT_INDEX.md",
+    "js_notes/JAVASCRIPT_INDEX.pdf",
+    "JAVASCRIPT_INDEX.baked.md",
     "JAVASCRIPT/23. Math Object.md",
+    "JAVASCRIPT/24. Destructuring.md",
+    "JAVASCRIPT/25. Date Object.md",
+    "JAVASCRIPT/26. Modules.md",
+    "JAVASCRIPT/27. Shallow Copy and Deep Copy..md",
+    "JAVASCRIPT/28. SetTimeOut() and SetInterval().md",
+    "JAVASCRIPT/29. asynchronous code.md",
+    "JAVASCRIPT/30. DOM.md",
+    "JAVASCRIPT/31. HTML Collection and NodList.md",
+    "JAVASCRIPT/32. Attribute Methods.md",
+    "JAVASCRIPT/33. Events.md",
+    "JAVASCRIPT/34. Event Propogation and Event Delegation.md",
+    "JAVASCRIPT/35. Generator function.md",
+    "JAVASCRIPT/36. Promises.md",
+    "JAVASCRIPT/37. fetch() API & response.json().md",
     "JAVASCRIPT/22. Local Storage And Session Storage..md",
     "JAVASCRIPT/21. Object.md",
     "JAVASCRIPT/20. STRING.md",
@@ -368,23 +253,19 @@
     "JAVASCRIPT/18. ARRAY.md",
     "JAVASCRIPT/17. JS Engine.md",
     "JAVASCRIPT/16. Window Function.md",
-    "JAVASCRIPT/15. CALL STACK.md",
-    "JAVASCRIPT/14. CLOSURE.md",
-    "JAVASCRIPT/13. SCOPE CHAINING.md",
-    "JAVASCRIPT/12. TYPE OF FUNCTIONS.md",
+    "js_notes/JAVASCRIPT_INDEX_1.baked.pdf",
+    "js_notes/JAVASCRIPT_INDEX.baked.pdf",
+    "js_notes/Attachments/asynchronous code.png",
+    "js_notes/Attachments/asynchronous code.html",
+    "js_notes/Attachments",
+    "js_notes/JAVASCRIPT_INDEX.baked.html",
+    "js_notes/JAVASCRIPT_INDEX.html",
+    "js_notes",
+    "New folder",
     "banner.svg",
     "JAVASCRIPT.zip",
-    "PL SQL",
     "Attachments/asynchronous code.png",
-    "Attachments",
-    "JAVASCRIPT/15. OBJECTS",
-    "Untitled.base",
-    "Untitled 1.base",
-    "Excalidraw",
     "Untitled.canvas",
-    "JAVA",
-    "Attachments/Pasted image 20261210211443.png",
-    "JAVASCRIPT/14. STRING",
-    "JAVASCRIPT/13. ARRAY HIGHER ORDER FUNCTIONS"
+    "Attachments/Pasted image 20261210211443.png"
   ]
 }
