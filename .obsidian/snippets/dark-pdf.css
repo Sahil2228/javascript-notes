@@ -1,4 +1,10 @@
+
 @media print {
+
+  /* =========================================
+     1. GLOBAL DARK THEME
+     ========================================= */
+
   body, .print, .markdown-preview-view {
     --background-primary: #1e1e1e !important;
     --background-secondary: #252526 !important;
@@ -6,8 +12,10 @@
     --code-normal: #abb2bf !important;
     --text-normal: #dcddde !important;
     --text-muted: #999999 !important;
+
     background-color: var(--background-primary) !important;
     color: var(--text-normal) !important;
+
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
@@ -17,126 +25,302 @@
     print-color-adjust: exact !important;
   }
 
-  /* Code Blocks */
-  pre, .markdown-rendered pre {
+
+  /* =========================================
+     2. END-OF-DOCUMENT SPACER
+     ========================================= */
+
+  .markdown-preview-view::after,
+  .markdown-rendered::after {
+    content: "\00a0" !important;
+    display: block !important;
+    height: 80px !important;
+    visibility: visible !important;
+  }
+
+
+  /* =========================================
+     3. CODE BLOCKS
+     ========================================= */
+
+  pre,
+  .markdown-rendered pre {
     background-color: #282c34 !important;
     border: 1px solid #3e4451 !important;
     border-radius: 6px !important;
+
     break-inside: avoid !important;
     page-break-inside: avoid !important;
   }
 
-  /* Inline Code Pills */
-  code, .markdown-rendered code {
+  pre code,
+  .markdown-rendered pre code {
+    background-color: transparent !important;
+    color: #abb2bf !important;
+    -webkit-text-fill-color: #abb2bf !important;
+  }
+
+
+  /* =========================================
+     4. INLINE CODE
+     ========================================= */
+
+  code,
+  .markdown-rendered code {
     background-color: #2c313c !important;
     color: #61afef !important;
+    -webkit-text-fill-color: #61afef !important;
     border-radius: 4px !important;
   }
 
-  pre code, .markdown-rendered pre code {
-    background-color: transparent !important;
-    color: #abb2bf !important;
-  }
 
-  /* Prevent Diagrams & Blockquotes From Splitting */
-  blockquote, img, svg {
+  /* =========================================
+     5. IMAGES AND DIAGRAMS
+     ========================================= */
+
+  img,
+  svg {
     break-inside: avoid !important;
     page-break-inside: avoid !important;
   }
 
-  /* Default Callouts ([!note], [!info], [!abstract]) -> Solid Dark Sky Blue */
+
+  /* =========================================
+     6. CALLOUT BASE STYLING
+     ========================================= */
+
+  .markdown-rendered .callout,
   .callout {
     display: block !important;
     visibility: visible !important;
     opacity: 1 !important;
+
+    background: #1c2b36 !important;
+    background-color: #1c2b36 !important;
+
+    border: 1px solid #38bdf8 !important;
+    border-left: 5px solid #38bdf8 !important;
+
+    box-shadow: none !important;
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
-    filter: none !important;
-    transform: none !important;
-    background-color: #1c2b36 !important;
-    border: 1px solid #2b4c65 !important;
-    border-left: 4px solid #38bdf8 !important;
-    color: #dcddde !important;
+
     padding: 12px 16px !important;
+    margin: 12px 0 16px !important;
     border-radius: 6px !important;
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
+
+    /* Allow Chromium to calculate pagination */
+    break-inside: auto !important;
+    page-break-inside: auto !important;
   }
 
-  .callout-title, .callout-title-inner {
+
+  /* =========================================
+     7. CALLOUT EXPANSION
+     ========================================= */
+
+  .callout.is-collapsed .callout-content {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+
+  /* =========================================
+     8. CALLOUT TITLES
+     ========================================= */
+
+  .callout-title {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
     color: #38bdf8 !important;
+    -webkit-text-fill-color: #38bdf8 !important;
+
     font-weight: 600 !important;
   }
 
-  .callout-icon svg {
+  .callout-title *,
+  .callout-title-inner,
+  .callout-title-inner * {
+    visibility: visible !important;
+    opacity: 1 !important;
+
     color: #38bdf8 !important;
-    stroke: #38bdf8 !important;
+    -webkit-text-fill-color: #38bdf8 !important;
   }
 
-  .callout-content, .callout-content p, .callout-content li {
+
+  /* =========================================
+     9. CALLOUT ICONS
+     ========================================= */
+
+  .callout-icon {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    color: #38bdf8 !important;
+    -webkit-text-fill-color: #38bdf8 !important;
+  }
+
+  .callout-icon svg {
+    visibility: visible !important;
+    opacity: 1 !important;
+    stroke: currentColor !important;
+  }
+
+
+  /* =========================================
+     10. CALLOUT BODY CONTENT
+     ========================================= */
+
+  .callout-content,
+  .callout-content * {
+    visibility: visible !important;
+    opacity: 1 !important;
+
     color: #dcddde !important;
+    -webkit-text-fill-color: #dcddde !important;
   }
 
-  /* Tip & Hint Callouts ([!tip], [!hint]) -> Solid Dark Mint Teal */
+  .callout-content a {
+    color: #61afef !important;
+    -webkit-text-fill-color: #61afef !important;
+  }
+
+  .callout-content strong,
+  .callout-content b {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+
+  .callout-content code {
+    background-color: #2c313c !important;
+    color: #61afef !important;
+    -webkit-text-fill-color: #61afef !important;
+  }
+
+
+  /* =========================================
+     11. TIP & HINT - DARK MINT TEAL
+     ========================================= */
+
   .callout[data-callout="tip"],
   .callout[data-callout="hint"] {
-    background-color: #1a2e2c !important;
-    border-color: #264d49 !important;
+    background: #183634 !important;
+    background-color: #183634 !important;
+
+    border-color: #2dd4bf !important;
     border-left-color: #2dd4bf !important;
   }
-  .callout[data-callout="tip"] .callout-title-inner,
-  .callout[data-callout="hint"] .callout-title-inner,
+
+  .callout[data-callout="tip"] .callout-title,
+  .callout[data-callout="tip"] .callout-title *,
+  .callout[data-callout="hint"] .callout-title,
+  .callout[data-callout="hint"] .callout-title *,
+  .callout[data-callout="tip"] .callout-icon,
+  .callout[data-callout="hint"] .callout-icon {
+    color: #2dd4bf !important;
+    -webkit-text-fill-color: #2dd4bf !important;
+  }
+
   .callout[data-callout="tip"] .callout-icon svg,
   .callout[data-callout="hint"] .callout-icon svg {
-    color: #2dd4bf !important;
     stroke: #2dd4bf !important;
   }
 
-  /* Important & Example Callouts ([!important], [!example]) -> Solid Dark Lavender */
+
+  /* =========================================
+     12. IMPORTANT & EXAMPLE - DARK LAVENDER
+     ========================================= */
+
   .callout[data-callout="important"],
   .callout[data-callout="example"] {
+    background: #272236 !important;
     background-color: #272236 !important;
-    border-color: #3f365c !important;
+
+    border-color: #a78bfa !important;
     border-left-color: #a78bfa !important;
   }
-  .callout[data-callout="important"] .callout-title-inner,
-  .callout[data-callout="example"] .callout-title-inner,
+
+  .callout[data-callout="important"] .callout-title,
+  .callout[data-callout="important"] .callout-title *,
+  .callout[data-callout="example"] .callout-title,
+  .callout[data-callout="example"] .callout-title *,
+  .callout[data-callout="important"] .callout-icon,
+  .callout[data-callout="example"] .callout-icon {
+    color: #a78bfa !important;
+    -webkit-text-fill-color: #a78bfa !important;
+  }
+
   .callout[data-callout="important"] .callout-icon svg,
   .callout[data-callout="example"] .callout-icon svg {
-    color: #a78bfa !important;
     stroke: #a78bfa !important;
   }
 
-  /* Warning & Caution Callouts ([!warning], [!caution]) -> Solid Dark Amber */
+
+  /* =========================================
+     13. WARNING & CAUTION - DARK AMBER
+     ========================================= */
+
   .callout[data-callout="warning"],
   .callout[data-callout="caution"] {
+    background: #2e281a !important;
     background-color: #2e281a !important;
-    border-color: #544726 !important;
+
+    border-color: #fbbf24 !important;
     border-left-color: #fbbf24 !important;
   }
-  .callout[data-callout="warning"] .callout-title-inner,
-  .callout[data-callout="caution"] .callout-title-inner,
+
+  .callout[data-callout="warning"] .callout-title,
+  .callout[data-callout="warning"] .callout-title *,
+  .callout[data-callout="caution"] .callout-title,
+  .callout[data-callout="caution"] .callout-title *,
+  .callout[data-callout="warning"] .callout-icon,
+  .callout[data-callout="caution"] .callout-icon {
+    color: #fbbf24 !important;
+    -webkit-text-fill-color: #fbbf24 !important;
+  }
+
   .callout[data-callout="warning"] .callout-icon svg,
   .callout[data-callout="caution"] .callout-icon svg {
-    color: #fbbf24 !important;
     stroke: #fbbf24 !important;
   }
 
-  /* Danger & Bug Callouts ([!danger], [!bug], [!error]) -> Solid Dark Coral Red */
+
+  /* =========================================
+     14. DANGER, BUG & ERROR - DARK CORAL RED
+     ========================================= */
+
   .callout[data-callout="danger"],
   .callout[data-callout="bug"],
   .callout[data-callout="error"] {
+    background: #2f1d1f !important;
     background-color: #2f1d1f !important;
-    border-color: #572d31 !important;
+
+    border-color: #f87171 !important;
     border-left-color: #f87171 !important;
   }
-  .callout[data-callout="danger"] .callout-title-inner,
-  .callout[data-callout="bug"] .callout-title-inner,
-  .callout[data-callout="error"] .callout-title-inner,
+
+  .callout[data-callout="danger"] .callout-title,
+  .callout[data-callout="danger"] .callout-title *,
+  .callout[data-callout="bug"] .callout-title,
+  .callout[data-callout="bug"] .callout-title *,
+  .callout[data-callout="error"] .callout-title,
+  .callout[data-callout="error"] .callout-title *,
+  .callout[data-callout="danger"] .callout-icon,
+  .callout[data-callout="bug"] .callout-icon,
+  .callout[data-callout="error"] .callout-icon {
+    color: #f87171 !important;
+    -webkit-text-fill-color: #f87171 !important;
+  }
+
   .callout[data-callout="danger"] .callout-icon svg,
   .callout[data-callout="bug"] .callout-icon svg,
   .callout[data-callout="error"] .callout-icon svg {
-    color: #f87171 !important;
     stroke: #f87171 !important;
   }
+
 }
