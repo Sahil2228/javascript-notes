@@ -7,15 +7,13 @@
 @media print {
 
   /* =========================================
-     1. DARK PAGE BACKGROUND
+     1. DARK DOCUMENT BACKGROUND
      ========================================= */
 
-  html,
   body,
   .print,
   .markdown-preview-view,
   .markdown-rendered {
-    background: #1e1e1e !important;
     background-color: #1e1e1e !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
@@ -23,18 +21,16 @@
 
   body,
   .print,
-  .markdown-preview-view,
-  .markdown-rendered {
+  .markdown-preview-view {
     --background-primary: #1e1e1e;
     --background-secondary: #252526;
     --code-background: #282c34;
     --code-normal: #abb2bf;
-    --text-normal: #dcddde;
     --text-muted: #999999;
   }
 
   /* =========================================
-     2. PRESERVE PRINT COLORS
+     2. PRESERVE ALL PRINT COLORS
      ========================================= */
 
   * {
@@ -43,14 +39,57 @@
   }
 
   /* =========================================
-     3. DOCUMENT END SPACER
+     3. CALLOUTS - ALWAYS LIGHT MODE
      ========================================= */
 
-  .markdown-preview-view::after,
-  .markdown-rendered::after {
-    content: "\00a0" !important;
-    display: block !important;
-    height: 80px !important;
+  .callout,
+  .markdown-rendered .callout,
+  .markdown-preview-view .callout {
+    background-color: #eaf8f6 !important;
+    border: 1px solid #ccebe6 !important;
+    border-radius: 10px !important;
+    color: #252525 !important;
+
+    --callout-color: 65, 190, 175;
+    --callout-icon: var(--callout-icon);
+
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Callout title */
+
+  .callout-title,
+  .callout-title-inner {
+    color: #269f98 !important;
+    font-weight: 700 !important;
+  }
+
+  /* Callout content */
+
+  .callout-content,
+  .callout-content p,
+  .callout-content li,
+  .callout-content ul,
+  .callout-content ol {
+    color: #252525 !important;
+  }
+
+  /* Preserve colourful bold text */
+
+  .callout strong,
+  .callout b {
+    color: #e66a9b !important;
+  }
+
+  /* Preserve inline code inside callouts */
+
+  .callout code {
+    background-color: #dcefed !important;
+    color: #397fae !important;
   }
 
   /* =========================================
@@ -59,28 +98,28 @@
 
   pre,
   .markdown-rendered pre {
-    background: #282c34 !important;
     background-color: #282c34 !important;
     border: 1px solid #3e4451 !important;
-    border-radius: 6px !important;
+    border-radius: 7px !important;
 
     break-inside: avoid !important;
     page-break-inside: avoid !important;
   }
 
   /* =========================================
-     5. CODE SYNTAX HIGHLIGHTING
-     DO NOT OVERRIDE TOKEN SPAN COLORS
+     5. PRESERVE CODE SYNTAX COLORS
      ========================================= */
 
   pre code,
   .markdown-rendered pre code {
-    background: transparent !important;
     background-color: transparent !important;
-    color: #abb2bf;
   }
 
-  /* Leave syntax-highlighted spans untouched */
+  pre code span,
+  .markdown-rendered pre code span {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
 
   /* =========================================
      6. INLINE CODE
@@ -88,7 +127,6 @@
 
   :not(pre) > code,
   .markdown-rendered :not(pre) > code {
-    background: #2c313c !important;
     background-color: #2c313c !important;
     color: #61afef !important;
     -webkit-text-fill-color: #61afef !important;
@@ -96,206 +134,146 @@
   }
 
   /* =========================================
-     7. IMAGES AND BLOCKQUOTES
+     7. HEADINGS
+     ========================================= */
+
+  h1, h2, h3, h4, h5, h6 {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* =========================================
+     8. IMAGES AND SVG
      ========================================= */
 
   img,
-  svg,
-  blockquote {
+  svg {
     break-inside: avoid !important;
     page-break-inside: avoid !important;
   }
 
   /* =========================================
-     8. DEFAULT CALLOUT
-     DARK SKY BLUE
+     9. DOCUMENT END SPACING
      ========================================= */
 
-  .markdown-rendered .callout,
-  .markdown-preview-view .callout,
-  .callout {
+  .markdown-preview-view::after,
+  .markdown-rendered::after {
+    content: "\00a0";
+    display: block;
+    height: 80px;
+  }
+
+}
+
+/* =========================================
+   BEAUTIFUL LIGHT CALLOUT DESIGN
+   ========================================= */
+
+.callout,
+.callout[data-callout] {
     display: block !important;
     visibility: visible !important;
     opacity: 1 !important;
 
-    background: #1c2b36 !important;
-    background-color: #1c2b36 !important;
+    background: #eaf8f6 !important;
+    background-color: #eaf8f6 !important;
 
-    border: 1px solid #38bdf8 !important;
-    border-left: 5px solid #38bdf8 !important;
+    border: 1px solid #c9eae4 !important;
+    border-left: 4px solid #55b9ad !important;
 
+    border-radius: 10px !important;
+
+    padding: 14px 18px !important;
+    margin: 16px 0 !important;
+
+    color: #303b40 !important;
+    -webkit-text-fill-color: #303b40 !important;
+
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05) !important;
+
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+}
+
+/* CALLOUT TITLE */
+
+.callout-title {
+    color: #269f98 !important;
+    font-weight: 700 !important;
+    font-size: 1.05em !important;
+
+    margin-bottom: 9px !important;
+}
+
+.callout-title-inner {
+    color: #269f98 !important;
+    font-weight: 700 !important;
+}
+
+.callout-icon {
+    color: #269f98 !important;
+}
+
+/* NORMAL TEXT */
+
+.callout-content,
+.callout-content p,
+.callout-content li {
+    color: #303b40 !important;
+    -webkit-text-fill-color: #303b40 !important;
+
+    line-height: 1.65 !important;
+}
+
+/* IMPORTANT WORDS */
+
+.callout-content strong,
+.callout-content b {
+    color: #e66b9b !important;
+    -webkit-text-fill-color: #e66b9b !important;
+    font-weight: 700 !important;
+}
+
+/* INLINE CODE - SOFT CHIPS */
+
+.callout-content code,
+.callout code {
+    background: #d8efeb !important;
+    background-color: #d8efeb !important;
+
+    color: #327fa7 !important;
+    -webkit-text-fill-color: #327fa7 !important;
+
+    border: 1px solid #c6e5df !important;
+    border-radius: 5px !important;
+
+    padding: 2px 5px !important;
+    font-size: 0.9em !important;
+}
+
+/* LINKS */
+
+.callout-content a {
+    color: #398db5 !important;
+    text-decoration: underline !important;
+}
+
+/* REMOVE UNNECESSARY DARK EFFECTS */
+
+.callout-content {
+    background: transparent !important;
     box-shadow: none !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-
-    padding: 12px 16px !important;
-    margin-bottom: 16px !important;
-    border-radius: 6px !important;
-  }
-
-  /* =========================================
-     9. CALLOUT TITLE
-     ========================================= */
-
-  .callout-title,
-  .callout-title-inner {
-    display: flex !important;
-    visibility: visible !important;
     opacity: 1 !important;
+}
 
-    color: #38bdf8 !important;
-    -webkit-text-fill-color: #38bdf8 !important;
+/* PRESERVE VISIBILITY */
 
-    font-weight: 600 !important;
-  }
-
-  .callout-icon,
-  .callout-icon svg {
-    color: #38bdf8 !important;
-    fill: none !important;
-    stroke: #38bdf8 !important;
-  }
-
-  /* =========================================
-     10. FORCE CALLOUT CONTENT VISIBILITY
-     IMPORTANT FIX
-     ========================================= */
-
-  .callout-content,
-  .callout-content p,
-  .callout-content ul,
-  .callout-content ol,
-  .callout-content li,
-  .callout-content strong,
-  .callout-content em,
-  .callout-content span,
-  .callout-content div,
-  .callout-content a {
+.callout,
+.callout * {
     visibility: visible !important;
-    opacity: 1 !important;
-
-    color: #dcddde !important;
-    -webkit-text-fill-color: #dcddde !important;
-  }
-
-  /* Inline code inside callouts */
-
-  .callout-content code {
-    background: #2c313c !important;
-    background-color: #2c313c !important;
-
-    color: #61afef !important;
-    -webkit-text-fill-color: #61afef !important;
-  }
-
-  /* Keep folded callouts expanded */
-
-  .callout.is-collapsed .callout-content {
-    display: block !important;
-  }
-
-  /* =========================================
-     11. TIP & HINT
-     DARK MINT TEAL
-     ========================================= */
-
-  .callout[data-callout="tip"],
-  .callout[data-callout="hint"] {
-    background: #183634 !important;
-    background-color: #183634 !important;
-
-    border-color: #2dd4bf !important;
-    border-left-color: #2dd4bf !important;
-  }
-
-  .callout[data-callout="tip"] .callout-title,
-  .callout[data-callout="tip"] .callout-title-inner,
-  .callout[data-callout="hint"] .callout-title,
-  .callout[data-callout="hint"] .callout-title-inner,
-  .callout[data-callout="tip"] .callout-icon svg,
-  .callout[data-callout="hint"] .callout-icon svg {
-    color: #2dd4bf !important;
-    -webkit-text-fill-color: #2dd4bf !important;
-    stroke: #2dd4bf !important;
-  }
-
-  /* =========================================
-     12. IMPORTANT & EXAMPLE
-     DARK LAVENDER
-     ========================================= */
-
-  .callout[data-callout="important"],
-  .callout[data-callout="example"] {
-    background: #272236 !important;
-    background-color: #272236 !important;
-
-    border-color: #a78bfa !important;
-    border-left-color: #a78bfa !important;
-  }
-
-  .callout[data-callout="important"] .callout-title,
-  .callout[data-callout="important"] .callout-title-inner,
-  .callout[data-callout="example"] .callout-title,
-  .callout[data-callout="example"] .callout-title-inner,
-  .callout[data-callout="important"] .callout-icon svg,
-  .callout[data-callout="example"] .callout-icon svg {
-    color: #a78bfa !important;
-    -webkit-text-fill-color: #a78bfa !important;
-    stroke: #a78bfa !important;
-  }
-
-  /* =========================================
-     13. WARNING & CAUTION
-     DARK AMBER
-     ========================================= */
-
-  .callout[data-callout="warning"],
-  .callout[data-callout="caution"] {
-    background: #2e281a !important;
-    background-color: #2e281a !important;
-
-    border-color: #fbbf24 !important;
-    border-left-color: #fbbf24 !important;
-  }
-
-  .callout[data-callout="warning"] .callout-title,
-  .callout[data-callout="warning"] .callout-title-inner,
-  .callout[data-callout="caution"] .callout-title,
-  .callout[data-callout="caution"] .callout-title-inner,
-  .callout[data-callout="warning"] .callout-icon svg,
-  .callout[data-callout="caution"] .callout-icon svg {
-    color: #fbbf24 !important;
-    -webkit-text-fill-color: #fbbf24 !important;
-    stroke: #fbbf24 !important;
-  }
-
-  /* =========================================
-     14. DANGER, BUG & ERROR
-     DARK CORAL RED
-     ========================================= */
-
-  .callout[data-callout="danger"],
-  .callout[data-callout="bug"],
-  .callout[data-callout="error"] {
-    background: #2f1d1f !important;
-    background-color: #2f1d1f !important;
-
-    border-color: #f87171 !important;
-    border-left-color: #f87171 !important;
-  }
-
-  .callout[data-callout="danger"] .callout-title,
-  .callout[data-callout="danger"] .callout-title-inner,
-  .callout[data-callout="bug"] .callout-title,
-  .callout[data-callout="bug"] .callout-title-inner,
-  .callout[data-callout="error"] .callout-title,
-  .callout[data-callout="error"] .callout-title-inner,
-  .callout[data-callout="danger"] .callout-icon svg,
-  .callout[data-callout="bug"] .callout-icon svg,
-  .callout[data-callout="error"] .callout-icon svg {
-    color: #f87171 !important;
-    -webkit-text-fill-color: #f87171 !important;
-    stroke: #f87171 !important;
-  }
-
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
 }
