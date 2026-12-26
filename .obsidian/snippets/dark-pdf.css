@@ -166,7 +166,8 @@
 }
 
 /* =========================================
-   BEAUTIFUL LIGHT CALLOUT DESIGN
+   CALLOUT - PURE WHITE DESIGN
+   Colourful text, NO dark patches
    ========================================= */
 
 .callout,
@@ -175,12 +176,11 @@
     visibility: visible !important;
     opacity: 1 !important;
 
-    background: #eaf8f6 !important;
-    background-color: #eaf8f6 !important;
+    background: #ffffff !important;
+    background-color: #ffffff !important;
 
-    border: 1px solid #c9eae4 !important;
+    border: 1px solid #e2e8ed !important;
     border-left: 4px solid #55b9ad !important;
-
     border-radius: 10px !important;
 
     padding: 14px 18px !important;
@@ -189,91 +189,97 @@
     color: #303b40 !important;
     -webkit-text-fill-color: #303b40 !important;
 
-    box-shadow: 0 2px 6px rgba(0,0,0,0.05) !important;
-
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04) !important;
 
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
+
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
 }
 
-/* CALLOUT TITLE */
+/* TITLE */
 
 .callout-title {
-    color: #269f98 !important;
+    color: #209e96 !important;
+    -webkit-text-fill-color: #209e96 !important;
     font-weight: 700 !important;
-    font-size: 1.05em !important;
-
-    margin-bottom: 9px !important;
 }
 
 .callout-title-inner {
-    color: #269f98 !important;
-    font-weight: 700 !important;
+    color: #209e96 !important;
+    -webkit-text-fill-color: #209e96 !important;
 }
 
-.callout-icon {
-    color: #269f98 !important;
+.callout-icon,
+.callout-icon svg {
+    color: #209e96 !important;
 }
 
 /* NORMAL TEXT */
 
 .callout-content,
 .callout-content p,
-.callout-content li {
+.callout-content li,
+.callout-content span {
     color: #303b40 !important;
     -webkit-text-fill-color: #303b40 !important;
-
+    background: transparent !important;
+    background-color: transparent !important;
     line-height: 1.65 !important;
 }
 
-/* IMPORTANT WORDS */
+/* BOLD AND IMPORTANT TEXT */
 
 .callout-content strong,
 .callout-content b {
-    color: #e66b9b !important;
-    -webkit-text-fill-color: #e66b9b !important;
+    color: #e45f91 !important;
+    -webkit-text-fill-color: #e45f91 !important;
     font-weight: 700 !important;
 }
 
-/* INLINE CODE - SOFT CHIPS */
+/* ALL INLINE CODE - REMOVE DARK PATCHES */
 
+.callout code,
 .callout-content code,
-.callout code {
-    background: #d8efeb !important;
-    background-color: #d8efeb !important;
+.callout-content p code,
+.callout-content li code,
+.callout-title code {
+    background: #f1f5f9 !important;
+    background-color: #f1f5f9 !important;
 
-    color: #327fa7 !important;
-    -webkit-text-fill-color: #327fa7 !important;
+    color: #287fb0 !important;
+    -webkit-text-fill-color: #287fb0 !important;
 
-    border: 1px solid #c6e5df !important;
-    border-radius: 5px !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 4px !important;
 
     padding: 2px 5px !important;
-    font-size: 0.9em !important;
+    box-shadow: none !important;
 }
 
 /* LINKS */
 
-.callout-content a {
-    color: #398db5 !important;
+.callout a {
+    color: #3188b5 !important;
+    -webkit-text-fill-color: #3188b5 !important;
     text-decoration: underline !important;
 }
 
-/* REMOVE UNNECESSARY DARK EFFECTS */
+/* REMOVE DARK BACKGROUNDS FROM NESTED ELEMENTS */
 
-.callout-content {
-    background: transparent !important;
+.callout *,
+.callout-content *,
+.callout-title * {
     box-shadow: none !important;
-    opacity: 1 !important;
 }
 
-/* PRESERVE VISIBILITY */
+/* PRESERVE PRINT COLOURS */
 
 .callout,
 .callout * {
-    visibility: visible !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
