@@ -163,6 +163,20 @@
     height: 80px;
   }
 
+    /* =========================================
+     10. PREVENT EMBEDDED NOTES FROM CLIPPING
+     ========================================= */
+  .internal-embed,
+  .markdown-embed,
+  .markdown-embed-content,
+  .markdown-embed-page {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    contain: none !important;
+  }
+
 }
 
 /* =========================================
